@@ -1,0 +1,41 @@
+{
+  "id": "family-toolkit-education-529",
+  "name": "529 Education Tracker",
+  "version": "0.1.0",
+  "description": "Preview PDF, CSV, or manually entered 529 statements for an existing Wealthfolio account.",
+  "author": "jarehart",
+  "main": "dist/addon.js",
+  "sdkVersion": "3.14.1",
+  "minWealthfolioVersion": "3.14.1",
+  "enabled": true,
+  "contributes": {
+    "routes": [
+      {
+        "id": "education-529"
+      }
+    ],
+    "links": {
+      "sidebar": [
+        {
+          "id": "education-529",
+          "route": "education-529",
+          "label": "529 Education",
+          "icon": "graduation-cap",
+          "order": 103
+        }
+      ]
+    }
+  },
+  "hostDependencies": {
+    "react": "^19.2.0"
+  },
+  "permissions": [
+    {
+      "category": "accounts",
+      "functions": [
+        "getAll"
+      ],
+      "purpose": "Associate a plan statement with an existing investment account in the active profile."
+    }
+  ]
+}

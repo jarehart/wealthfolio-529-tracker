@@ -1,0 +1,67 @@
+.education-529 {
+  max-width: 65rem;
+  margin-inline: auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  color: var(--foreground, CanvasText);
+}
+.education-529 h1 { margin: 0; font-size: 1.7rem; font-weight: 650; }
+.education-529 h2 { margin: 0; font-size: 1.2rem; font-weight: 650; }
+.education-529 h3 { margin: 1rem 0 .3rem; font-size: 1.04rem; font-weight: 650; }
+.education-529 p { margin-block: .5rem; }
+.edu-muted { color: var(--muted-foreground, CanvasText); }
+.edu-panel { margin-top: 1rem; padding: 1rem; border: 1px solid var(--border, GrayText); border-radius: .65rem; }
+.education-529 fieldset, .edu-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: .8rem 1rem;
+  margin: .85rem 0;
+}
+.education-529 label { display: grid; gap: .35rem; align-content: start; min-width: 0; font-weight: 550; }
+.edu-account { margin-top: 1rem; max-width: 25rem; }
+.education-529 input, .education-529 select, .education-529 button, .education-529 textarea {
+  min-width: 0;
+  border: 1px solid var(--border, GrayText);
+  border-radius: .4rem;
+  padding: .45rem .6rem;
+  background: var(--background, Canvas);
+  color: var(--foreground, CanvasText);
+  font: inherit;
+}
+.education-529 button { margin: .3rem .5rem .3rem 0; font-weight: 600; cursor: pointer; }
+.education-529 button:disabled { opacity: .55; }
+.education-529 summary { cursor: pointer; font-weight: 600; }
+.edu-modes { display: flex; flex-wrap: wrap; gap: .25rem; margin-top: .85rem; }
+.edu-modes button[aria-pressed="true"] { background: var(--muted, Canvas); }
+.education-529 .edu-primary {
+  background: var(--primary, Highlight);
+  color: var(--primary-foreground, HighlightText);
+}
+.edu-paste { margin-top: .7rem; }
+.edu-paste label { margin-top: .5rem; }
+.edu-paste textarea { resize: vertical; }
+.edu-statement-text {
+  max-height: 18rem;
+  margin: .6rem 0;
+  padding: .6rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--border, GrayText);
+  border-radius: .4rem;
+}
+.education-529 .edu-check { display: flex; align-items: center; gap: .5rem; margin-block: .8rem; }
+.edu-table {
+  max-height: 25rem;
+  overflow: auto;
+  margin: .75rem 0;
+  border: 1px solid var(--border, GrayText);
+  border-radius: .45rem;
+}
+.edu-table table { width: 100%; border-collapse: separate; border-spacing: 0; }
+.edu-table th, .edu-table td { padding: .5rem .65rem; text-align: left; vertical-align: top; white-space: nowrap; }
+.edu-table thead th { position: sticky; top: 0; background: var(--background, Canvas); }
+.edu-table tbody tr > * { border-top: 1px solid var(--border, GrayText); font-variant-numeric: tabular-nums; }
+.edu-metrics > div { padding: .7rem; border-radius: .35rem; background: var(--muted, Canvas); }
+.edu-metrics dt { color: var(--muted-foreground, CanvasText); }
+.edu-metrics dd { margin: .25rem 0 0; font-weight: 650; font-variant-numeric: tabular-nums; }
+.education-529 :focus-visible { outline: 2px solid var(--ring, Highlight); outline-offset: 3px; }
